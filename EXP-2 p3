@@ -1,5 +1,5 @@
+// NIHAL CHANV 
 #include <stdio.h>
-// NIHAL CHANV IT100
 int main()
 {
     int seconds, hours, minutes, remaining;
